@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class AppCanvasTests | Ashmita part1&amp;2 xml document </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class AppCanvasTests | Ashmita part1&amp;2 xml document ">
+      
+      <meta name="description" content="Unit tests for validating the functionality of the  class, including drawing operations, state management, resizing, pen colour, and shape rendering.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/ASE2025repos/ase-boose-assignment-sashmita22-ux/new/main/apiSpec/new?filename=BooseTest_AppCanvasTests.md&amp;value=---%0Auid%3A%20BooseTest.AppCanvasTests%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="Ashmita part1&amp;2 xml document">
+            Ashmita part1&amp;2 xml document
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="BooseTest.AppCanvasTests">
+
+
+
+  <h1 id="BooseTest_AppCanvasTests" data-uid="BooseTest.AppCanvasTests" class="text-break">
+Class AppCanvasTests  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sashmita22-ux/blob/main/BooseTest/AppCanvasTests.cs/#L15"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="BooseTest.html">BooseTest</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>BooseTest.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Unit tests for validating the functionality of the <a class="xref" href="BOOSEapp.AppCanvas.html">AppCanvas</a> class,
+including drawing operations, state management, resizing, pen colour, and shape rendering.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestClass]
+public class AppCanvasTests</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">AppCanvasTests</span></div>
+    </dd>
+  </dl>
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone">object.MemberwiseClone()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="BooseTest_AppCanvasTests_Circle_ShouldDrawFilled_" data-uid="BooseTest.AppCanvasTests.Circle_ShouldDrawFilled*"></a>
+
+  <h3 id="BooseTest_AppCanvasTests_Circle_ShouldDrawFilled" data-uid="BooseTest.AppCanvasTests.Circle_ShouldDrawFilled">
+  Circle_ShouldDrawFilled()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sashmita22-ux/blob/main/BooseTest/AppCanvasTests.cs/#L110"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Tests that a filled circle produces coloured pixels inside its radius.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void Circle_ShouldDrawFilled()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BooseTest_AppCanvasTests_Circle_ShouldDrawOutline_" data-uid="BooseTest.AppCanvasTests.Circle_ShouldDrawOutline*"></a>
+
+  <h3 id="BooseTest_AppCanvasTests_Circle_ShouldDrawOutline" data-uid="BooseTest.AppCanvasTests.Circle_ShouldDrawOutline">
+  Circle_ShouldDrawOutline()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sashmita22-ux/blob/main/BooseTest/AppCanvasTests.cs/#L96"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Tests that an outline circle is drawn correctly by checking pixels at a known position.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void Circle_ShouldDrawOutline()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BooseTest_AppCanvasTests_Clear_ShouldResetToWhite_" data-uid="BooseTest.AppCanvasTests.Clear_ShouldResetToWhite*"></a>
+
+  <h3 id="BooseTest_AppCanvasTests_Clear_ShouldResetToWhite" data-uid="BooseTest.AppCanvasTests.Clear_ShouldResetToWhite">
+  Clear_ShouldResetToWhite()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sashmita22-ux/blob/main/BooseTest/AppCanvasTests.cs/#L179"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Validates that calling <a class="xref" href="BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_Clear">Clear()</a> resets the entire canvas to white.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void Clear_ShouldResetToWhite()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BooseTest_AppCanvasTests_Constructor_ShouldInitializeBitmapAndCenterPosition_" data-uid="BooseTest.AppCanvasTests.Constructor_ShouldInitializeBitmapAndCenterPosition*"></a>
+
+  <h3 id="BooseTest_AppCanvasTests_Constructor_ShouldInitializeBitmapAndCenterPosition" data-uid="BooseTest.AppCanvasTests.Constructor_ShouldInitializeBitmapAndCenterPosition">
+  Constructor_ShouldInitializeBitmapAndCenterPosition()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sashmita22-ux/blob/main/BooseTest/AppCanvasTests.cs/#L41"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that the <a class="xref" href="BOOSEapp.AppCanvas.html">AppCanvas</a> constructor correctly initializes the
+bitmap and centers the pen position based on width and height.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void Constructor_ShouldInitializeBitmapAndCenterPosition()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BooseTest_AppCanvasTests_DrawTo_ShouldDrawLineAndUpdatePosition_" data-uid="BooseTest.AppCanvasTests.DrawTo_ShouldDrawLineAndUpdatePosition*"></a>
+
+  <h3 id="BooseTest_AppCanvasTests_DrawTo_ShouldDrawLineAndUpdatePosition" data-uid="BooseTest.AppCanvasTests.DrawTo_ShouldDrawLineAndUpdatePosition">
+  DrawTo_ShouldDrawLineAndUpdatePosition()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sashmita22-ux/blob/main/BooseTest/AppCanvasTests.cs/#L74"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Confirms that <a class="xref" href="BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_DrawTo_System_Int32_System_Int32_">DrawTo(int, int)</a> draws a visible line
+and updates the current pen position to the endpoint.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void DrawTo_ShouldDrawLineAndUpdatePosition()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BooseTest_AppCanvasTests_MoveTo_ShouldUpdatePosition_" data-uid="BooseTest.AppCanvasTests.MoveTo_ShouldUpdatePosition*"></a>
+
+  <h3 id="BooseTest_AppCanvasTests_MoveTo_ShouldUpdatePosition" data-uid="BooseTest.AppCanvasTests.MoveTo_ShouldUpdatePosition">
+  MoveTo_ShouldUpdatePosition()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sashmita22-ux/blob/main/BooseTest/AppCanvasTests.cs/#L58"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Ensures that <a class="xref" href="BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_MoveTo_System_Int32_System_Int32_">MoveTo(int, int)</a> updates the pen coordinates correctly.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void MoveTo_ShouldUpdatePosition()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BooseTest_AppCanvasTests_PenColourProperty_SetGet_ShouldWork_" data-uid="BooseTest.AppCanvasTests.PenColourProperty_SetGet_ShouldWork*"></a>
+
+  <h3 id="BooseTest_AppCanvasTests_PenColourProperty_SetGet_ShouldWork" data-uid="BooseTest.AppCanvasTests.PenColourProperty_SetGet_ShouldWork">
+  PenColourProperty_SetGet_ShouldWork()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sashmita22-ux/blob/main/BooseTest/AppCanvasTests.cs/#L218"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Tests getter and setter functionality of the <a class="xref" href="BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_PenColour">PenColour</a> property.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void PenColourProperty_SetGet_ShouldWork()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BooseTest_AppCanvasTests_Rect_ShouldDrawFilled_" data-uid="BooseTest.AppCanvasTests.Rect_ShouldDrawFilled*"></a>
+
+  <h3 id="BooseTest_AppCanvasTests_Rect_ShouldDrawFilled" data-uid="BooseTest.AppCanvasTests.Rect_ShouldDrawFilled">
+  Rect_ShouldDrawFilled()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sashmita22-ux/blob/main/BooseTest/AppCanvasTests.cs/#L142"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Checks that a filled rectangle results in coloured pixels inside the region.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void Rect_ShouldDrawFilled()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BooseTest_AppCanvasTests_Rect_ShouldDrawOutline_" data-uid="BooseTest.AppCanvasTests.Rect_ShouldDrawOutline*"></a>
+
+  <h3 id="BooseTest_AppCanvasTests_Rect_ShouldDrawOutline" data-uid="BooseTest.AppCanvasTests.Rect_ShouldDrawOutline">
+  Rect_ShouldDrawOutline()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sashmita22-ux/blob/main/BooseTest/AppCanvasTests.cs/#L128"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that an outline rectangle is drawn at the expected position.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void Rect_ShouldDrawOutline()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BooseTest_AppCanvasTests_Reset_ShouldSetPositionTo100_100_" data-uid="BooseTest.AppCanvasTests.Reset_ShouldSetPositionTo100_100*"></a>
+
+  <h3 id="BooseTest_AppCanvasTests_Reset_ShouldSetPositionTo100_100" data-uid="BooseTest.AppCanvasTests.Reset_ShouldSetPositionTo100_100">
+  Reset_ShouldSetPositionTo100_100()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sashmita22-ux/blob/main/BooseTest/AppCanvasTests.cs/#L233"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Verifies that <a class="xref" href="BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_Reset">Reset()</a> positions the pen at a default location (100,100).</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void Reset_ShouldSetPositionTo100_100()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BooseTest_AppCanvasTests_SetColour_ShouldChangePenColour_" data-uid="BooseTest.AppCanvasTests.SetColour_ShouldChangePenColour*"></a>
+
+  <h3 id="BooseTest_AppCanvasTests_SetColour_ShouldChangePenColour" data-uid="BooseTest.AppCanvasTests.SetColour_ShouldChangePenColour">
+  SetColour_ShouldChangePenColour()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sashmita22-ux/blob/main/BooseTest/AppCanvasTests.cs/#L203"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Ensures <a class="xref" href="BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_SetColour_System_Int32_System_Int32_System_Int32_">SetColour(int, int, int)</a> updates the pen colour used for drawing.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void SetColour_ShouldChangePenColour()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BooseTest_AppCanvasTests_Set_ShouldResizeCanvas_" data-uid="BooseTest.AppCanvasTests.Set_ShouldResizeCanvas*"></a>
+
+  <h3 id="BooseTest_AppCanvasTests_Set_ShouldResizeCanvas" data-uid="BooseTest.AppCanvasTests.Set_ShouldResizeCanvas">
+  Set_ShouldResizeCanvas()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sashmita22-ux/blob/main/BooseTest/AppCanvasTests.cs/#L250"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Confirms that calling <a class="xref" href="BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_Set_System_Int32_System_Int32_">Set(int, int)</a> resizes the canvas bitmap
+and clears all previous drawings.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void Set_ShouldResizeCanvas()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BooseTest_AppCanvasTests_Setup_" data-uid="BooseTest.AppCanvasTests.Setup*"></a>
+
+  <h3 id="BooseTest_AppCanvasTests_Setup" data-uid="BooseTest.AppCanvasTests.Setup">
+  Setup()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sashmita22-ux/blob/main/BooseTest/AppCanvasTests.cs/#L27"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Initializes a fresh canvas before each test method runs.
+Ensures a clean and isolated test environment.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestInitialize]
+public void Setup()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BooseTest_AppCanvasTests_Tri_ShouldDrawTriangle_" data-uid="BooseTest.AppCanvasTests.Tri_ShouldDrawTriangle*"></a>
+
+  <h3 id="BooseTest_AppCanvasTests_Tri_ShouldDrawTriangle" data-uid="BooseTest.AppCanvasTests.Tri_ShouldDrawTriangle">
+  Tri_ShouldDrawTriangle()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sashmita22-ux/blob/main/BooseTest/AppCanvasTests.cs/#L160"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Ensures triangle drawing produces non-white pixels along edges.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void Tri_ShouldDrawTriangle()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="BooseTest_AppCanvasTests_WriteText_ShouldDrawSomePixels_" data-uid="BooseTest.AppCanvasTests.WriteText_ShouldDrawSomePixels*"></a>
+
+  <h3 id="BooseTest_AppCanvasTests_WriteText_ShouldDrawSomePixels" data-uid="BooseTest.AppCanvasTests.WriteText_ShouldDrawSomePixels">
+  WriteText_ShouldDrawSomePixels()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/ASE2025repos/ase-boose-assignment-sashmita22-ux/blob/main/BooseTest/AppCanvasTests.cs/#L268"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Ensures <a class="xref" href="BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_WriteText_System_String_">WriteText(string)</a> renders visible text on the canvas.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[TestMethod]
+public void WriteText_ShouldDrawSomePixels()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/ASE2025repos/ase-boose-assignment-sashmita22-ux/blob/main/BooseTest/AppCanvasTests.cs/#L15" class="edit-link">Edit this page</a>
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

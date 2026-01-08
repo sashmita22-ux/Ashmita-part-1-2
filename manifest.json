@@ -1,0 +1,298 @@
+{
+  "source_base_path": "C:/Users/Pc/Downloads/part1 and part 2 xml cmt",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.AppCanvas.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.AppCanvas.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.AppCanvas",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.AppCanvas.yml\" sourcestartlinenumber=\"1\">Provides a drawable canvas used by the BOOSE interpreter for executing drawing commands.\nSupports pen movement, drawing shapes, colour changes, and text rendering.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.ExecutionLogger.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.ExecutionLogger.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.ExecutionLogger",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.ExecutionLogger.yml\" sourcestartlinenumber=\"1\">Provides a centralized logging mechanism for tracking\nexecuted BOOSE commands during program execution.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.ExpressionEvaluator.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.ExpressionEvaluator.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.ExpressionEvaluator",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.ExpressionEvaluator.yml\" sourcestartlinenumber=\"1\">Evaluates arithmetic, comparison, and boolean expressions used in BOOSE programs.\nSupports numeric operations, boolean logic, relational operators, variables,\narray access, and parentheses.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Form1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Form1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Form1",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Form1.yml\" sourcestartlinenumber=\"1\">Main Windows Form for the BOOSE drawing application.\nProvides the user interface for entering commands, executing programs,\nrendering graphical output, saving images, and viewing application information.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.MethodDefinition.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.MethodDefinition.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.MethodDefinition",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.MethodDefinition.yml\" sourcestartlinenumber=\"1\">Represents a user-defined method in the BOOSE language.\nStores metadata about the method such as its name, return type,\nparameters, and body instructions.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.MethodStore.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.MethodStore.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.MethodStore",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.MethodStore.yml\" sourcestartlinenumber=\"1\">Stores and manages all user-defined methods in the BOOSE interpreter.\nProvides functionality to add, retrieve, and clear method definitions.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Parser.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Parser.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Parser",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Parser.yml\" sourcestartlinenumber=\"1\">Parses and executes BOOSE language programs.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Value.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Value.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Value",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Value.yml\" sourcestartlinenumber=\"1\">Represents a strongly-typed value used by the BOOSE language interpreter.\nA value can be an integer, real number, or boolean.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.ValueKind.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.ValueKind.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.ValueKind",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.ValueKind.yml\" sourcestartlinenumber=\"1\">Represents the underlying data type of a <xref href=\"BOOSEapp.Value\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.VariableStore.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.VariableStore.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.VariableStore",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.VariableStore.yml\" sourcestartlinenumber=\"1\">Manages variables and arrays for the BOOSE language interpreter.\nSupports nested scopes through a parent variable store.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseTest.AppCanvasTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseTest.AppCanvasTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseTest.AppCanvasTests",
+      "Summary": "<p sourcefile=\"api/BooseTest.AppCanvasTests.yml\" sourcestartlinenumber=\"1\">Unit tests for validating the functionality of the <xref href=\"BOOSEapp.AppCanvas\" data-throw-if-not-resolved=\"false\"></xref> class,\nincluding drawing operations, state management, resizing, pen colour, and shape rendering.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseTest.ExecutionLoggerTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseTest.ExecutionLoggerTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseTest.ExecutionLoggerTests",
+      "Summary": "<p sourcefile=\"api/BooseTest.ExecutionLoggerTests.yml\" sourcestartlinenumber=\"1\">Unit tests for verifying the behavior of the ExecutionLogger.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseTest.FullProgramTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseTest.FullProgramTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseTest.FullProgramTests",
+      "Summary": "<p sourcefile=\"api/BooseTest.FullProgramTests.yml\" sourcestartlinenumber=\"1\">Contains full program-level unit tests for the BOOSE interpreter.\nThese tests execute complete BOOSE programs through the Parser\nto validate variables, arrays, control flow, and method execution.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseTest.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseTest.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseTest",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/getting-started.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/getting-started.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/introduction.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/introduction.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "docs/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "docs/toc.html"
+        },
+        ".json": {
+          "relative_path": "docs/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}
